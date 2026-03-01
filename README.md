@@ -2,7 +2,8 @@
 
 ## Live Website (GitHub Pages)
 
-(https://meet.google.com/mtb-sxmk-hig)
+(https://tariqmiqdad21.github.io/cloud-beginner-cicd-pages-TareqZeadMiqdad/)
 ## How to run locally
 
 Open index.html in your browser.
+
