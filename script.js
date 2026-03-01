@@ -1,3 +1,4 @@
 document.getElementById("btn").addEventListener("click", () => {
-  document.getElementById("msg").innerText = "Hello from JavaScript! OK";
+  document.getElementById("msg").innerText = "Tariq Zead Miqdad";
+
 });
